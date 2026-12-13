@@ -6,6 +6,17 @@ This document provides instructions for AI agents to update the `build/operating
 
 The AWS AMI project maintains a database of Amazon Machine Images (AMIs) in `build/ami.db` and a JSON configuration file `build/operating-systems.json` that defines filters for the website generation tool `build/web.pl`.
 
+## Skill: update-operating-systems
+
+To add new OS versions or update filters in `build/operating-systems.json`,
+**use the `update-operating-systems` skill**
+(`.agents/skills/update-operating-systems/SKILL.md`).
+It automates the step-by-step process documented below. One important
+difference: the skill discovers new AMIs by querying the **public AWS EC2 API**
+(`aws ec2 describe-images`, region `us-east-1`) instead of the local
+`build/ami.db`, which may be stale. The database information below is still
+accurate for the schema, filters, patterns and example queries.
+
 ## Database Structure
 
 The `build/ami.db` is a SQLite database created by `build/build.sh` with the following schema:
@@ -286,6 +297,7 @@ sqlite3 ami.db "SELECT DISTINCT name FROM images WHERE ownerId = '801119661308' 
 - Config File: `build/operating-systems.json`
 - Build Script: `build/build.sh`
 - Web Generator: `build/web.pl`
+- Update Skill: `.agents/skills/update-operating-systems/SKILL.md`
 
 ## Notes
 
