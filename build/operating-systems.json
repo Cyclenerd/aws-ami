@@ -23,6 +23,11 @@
 				"filter": "suse-sles-16-0-v[0-9]*-hvm",
 				"name": "suse-sles-16-0",
 				"description": "SUSE Linux Enterprise Server 16.0"
+			},
+			{
+				"filter": "suse-sles-16-1-v[0-9]*-hvm",
+				"name": "suse-sles-16-1",
+				"description": "SUSE Linux Enterprise Server 16.1"
 			}
 		]
 	},
@@ -150,6 +155,28 @@
 				"filter": "ubuntu-minimal/images/hvm-ssd-gp3/ubuntu-resolute-26.04",
 				"name": "ubuntu-26-04-minimal",
 				"description": "Ubuntu 26.04 (Resolute) Minimal"
+			},
+			{
+				"filter": "ubuntu/images/hvm-ssd-gp3/ubuntu-stonking-26.10",
+				"name": "ubuntu-26-10",
+				"description": "Ubuntu 26.10 (Stonking)"
+			},
+			{
+				"filter": "ubuntu-minimal/images/hvm-ssd-gp3/ubuntu-stonking-26.10",
+				"name": "ubuntu-26-10-minimal",
+				"description": "Ubuntu 26.10 (Stonking) Minimal"
+			}
+		]
+	},
+	{
+		"owner": "099720109477",
+		"name": "ubuntu-core",
+		"description": "Ubuntu Core",
+		"versions": [
+			{
+				"filter": "ubuntu-core/images/hvm-ssd-gp3/ubuntu-resolute-26.04",
+				"name": "ubuntu-core-26-04",
+				"description": "Ubuntu Core 26.04"
 			}
 		]
 	},
@@ -194,6 +221,11 @@
 				"filter": "CentOS Stream 9",
 				"name": "centos-stream-9",
 				"description": "CentOS Stream 9"
+			},
+			{
+				"filter": "CentOS Stream 10",
+				"name": "centos-stream-10",
+				"description": "CentOS Stream 10"
 			},
 			{
 				"filter": "Fedora-Cloud-Base-AmazonEC2\\.[a-z0-9_]*-41",
@@ -385,6 +417,36 @@
 				"filter": "RHEL_HA-10.1",
 				"name": "rhel-10-1-ha",
 				"description": "RHEL 10.1 with HA"
+			},
+			{
+				"filter": "RHEL-9.8",
+				"name": "rhel-9-8",
+				"description": "RHEL 9.8"
+			},
+			{
+				"filter": "RHEL_HA-9.8",
+				"name": "rhel-9-8-ha",
+				"description": "RHEL 9.8 with HA"
+			},
+			{
+				"filter": "RHEL-9.9",
+				"name": "rhel-9-9",
+				"description": "RHEL 9.9"
+			},
+			{
+				"filter": "RHEL-10.2",
+				"name": "rhel-10-2",
+				"description": "RHEL 10.2"
+			},
+			{
+				"filter": "RHEL_HA-10.2",
+				"name": "rhel-10-2-ha",
+				"description": "RHEL 10.2 with HA"
+			},
+			{
+				"filter": "RHEL-10.3",
+				"name": "rhel-10-3",
+				"description": "RHEL 10.3"
 			}
 		]
 	},
@@ -417,6 +479,11 @@
 				"filter": "amzn-ec2-macos-26",
 				"name": "macos-26",
 				"description": "Apple macOS 26 (Tahoe)"
+			},
+			{
+				"filter": "amzn-ec2-macos-27",
+				"name": "macos-27",
+				"description": "Apple macOS 27 (Golden Gate)"
 			}
 		]
 	},
@@ -434,6 +501,11 @@
 				"filter": "arch-linux-ec2-hvm",
 				"name": "arch-linux-ec2",
 				"description": "Arch Linux (EC2 optimized)"
+			},
+			{
+				"filter": "arch-linux-lts-hvm",
+				"name": "arch-linux-lts",
+				"description": "Arch Linux (LTS kernel)"
 			}
 		]
 	},
@@ -471,6 +543,26 @@
 				"filter": "AlmaLinux OS 10.1",
 				"name": "alma-linux-10-1",
 				"description": "AlmaLinux OS 10.1"
+			},
+			{
+				"filter": "AlmaLinux OS 9.8",
+				"name": "alma-linux-9-8",
+				"description": "AlmaLinux OS 9.8"
+			},
+			{
+				"filter": "AlmaLinux OS 9.9",
+				"name": "alma-linux-9-9",
+				"description": "AlmaLinux OS 9.9"
+			},
+			{
+				"filter": "AlmaLinux OS 10.2",
+				"name": "alma-linux-10-2",
+				"description": "AlmaLinux OS 10.2"
+			},
+			{
+				"filter": "AlmaLinux OS 10.3",
+				"name": "alma-linux-10-3",
+				"description": "AlmaLinux OS 10.3"
 			}
 		]
 	},
@@ -480,7 +572,7 @@
 		"description": "FreeBSD",
 		"versions": [
 			{
-				"filter": "FreeBSD 13.3-STABLE",
+				"filter": "FreeBSD 13.5-STABLE",
 				"name": "freebsd-13-5",
 				"description": "FreeBSD 13.5"
 			},
@@ -560,6 +652,46 @@
 				"filter": "Rocky-10-EC2-LVM-10.1",
 				"name": "rocky-linux-10-1-lvm",
 				"description": "Rocky 10.1 with LVM"
+			},
+			{
+				"filter": "Rocky-9-EC2-Base-9.8",
+				"name": "rocky-linux-9-8",
+				"description": "Rocky 9.8"
+			},
+			{
+				"filter": "Rocky-9-EC2-LVM-9.8",
+				"name": "rocky-linux-9-8-lvm",
+				"description": "Rocky 9.8 with LVM"
+			},
+			{
+				"filter": "Rocky-9-EC2-Base-9.9",
+				"name": "rocky-linux-9-9",
+				"description": "Rocky 9.9"
+			},
+			{
+				"filter": "Rocky-9-EC2-LVM-9.9",
+				"name": "rocky-linux-9-9-lvm",
+				"description": "Rocky 9.9 with LVM"
+			},
+			{
+				"filter": "Rocky-10-EC2-Base-10.2",
+				"name": "rocky-linux-10-2",
+				"description": "Rocky 10.2"
+			},
+			{
+				"filter": "Rocky-10-EC2-LVM-10.2",
+				"name": "rocky-linux-10-2-lvm",
+				"description": "Rocky 10.2 with LVM"
+			},
+			{
+				"filter": "Rocky-10-EC2-Base-10.3",
+				"name": "rocky-linux-10-3",
+				"description": "Rocky 10.3"
+			},
+			{
+				"filter": "Rocky-10-EC2-LVM-10.3",
+				"name": "rocky-linux-10-3-lvm",
+				"description": "Rocky 10.3 with LVM"
 			}
 		]
 	},
